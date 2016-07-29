@@ -1,6 +1,6 @@
 #About Alzheimer's Disease  
 
-##Definition of Alzheimer's  
+##Definition of Alzheimer's (this is for app, rest is for us)  
 
 Alzheimer's disease is a progressive, degenerative disorder that attacks the brain's nerve cells, or neurons, resulting in loss of memory, thinking and language skills, and behavioral changes.  Alzheimer's is the most common cause of dementia, or loss of intellectual function, among people aged 65 and older.  
 
@@ -34,7 +34,7 @@ In this stage, there is almost total memory loss. The individual may:
 * There is a strong need for holding something close for tactile stimulation, nurturing, companionship and comfort  
 * Basic abilities such as eating, walking, and sitting up fade during this period; the individual may no longer recognize when he is thirsty or hungry and will need help with all basic activities of daily living.  
 
-##Resources  
+##Resources (should we add this to homepage?)  
 Alzheimer's Foundation of America hotline: 866-323-85484  
 AFA website: http://www.alzfdn.org/  
 Alzheimer's Association hotline: +1 800-272-3900
