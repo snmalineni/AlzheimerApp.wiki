@@ -2,10 +2,7 @@
 
 ##Definition of Alzheimer's  
 
-Alzheimer's disease is a progressive, degenerative disorder that attacks the brain's nerve cells, or neurons, resulting in loss of memory, thinking and language skills, and behavioral changes.  
-Alzheimer's disease is the most common cause of dementia, or loss of intellectual function, among people aged 65 and older.  
-Alzheimer's disease is not a normal part of aging.  
-Origin of the term Alzheimer's disease dates back to 1906 when Dr. Alois Alzheimer, a German physician, presented a case history before a medical meeting of a 51-year-old woman who suffered from a rare brain disorder. A brain autopsy identified the plaques and tangles that today characterize Alzheimer's disease.  
+Alzheimer's disease is a progressive, degenerative disorder that attacks the brain's nerve cells, or neurons, resulting in loss of memory, thinking and language skills, and behavioral changes.  Alzheimer's is the most common cause of dementia, or loss of intellectual function, among people aged 65 and older.  
 
 ##Stages of Alzheimer's Disease  
 
@@ -35,4 +32,9 @@ In this stage, there is almost total memory loss. The individual may:
 * Mistake a person for someone else  
 * Delusions—such as thinking he/she needs to go to work — may set in, even though he/she no longer has a job  
 * There is a strong need for holding something close for tactile stimulation, nurturing, companionship and comfort  
-* Basic abilities such as eating, walking, and sitting up fade during this period; the individual may no longer recognize when he is thirsty or hungry and will need help with all basic activities of daily living.
+* Basic abilities such as eating, walking, and sitting up fade during this period; the individual may no longer recognize when he is thirsty or hungry and will need help with all basic activities of daily living.  
+
+##Resources  
+Alzheimer's Foundation of America hotline: 866-323-85484  
+AFA website: http://www.alzfdn.org/
+Alzheimer's Association hotline: +1 800-272-3900
