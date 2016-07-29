@@ -36,5 +36,5 @@ In this stage, there is almost total memory loss. The individual may:
 
 ##Resources  
 Alzheimer's Foundation of America hotline: 866-323-85484  
-AFA website: http://www.alzfdn.org/
+AFA website: http://www.alzfdn.org/  
 Alzheimer's Association hotline: +1 800-272-3900
